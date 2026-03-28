@@ -1,0 +1,4 @@
+2026-03-28T11:07:19+0530 | INFO     | mlops_pipeline | JOB START
+2026-03-28T11:07:19+0530 | INFO     | mlops_pipeline | Config loaded — seed=42 | window=10 | version=v1
+2026-03-28T11:07:19+0530 | INFO     | mlops_pipeline | Dataset loaded — 10000 rows
+2026-03-28T11:07:19+0530 | INFO     | mlops_pipeline | JOB COMPLETE
